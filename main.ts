@@ -4,8 +4,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Tolkien's word for the sudden joyous turn: a catastrophe that goes right.
-const WORD = "eucatastrophe";
+// A word everyone knows and everyone has felt: it needs no explanation and still aches.
+const WORD = "homesick";
 
 function checkGate(text: string): void {
   if (!/^\p{L}+$/u.test(text)) throw new Error(`"${text}" is not exactly one word of letters`);
